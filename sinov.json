@@ -1,31 +1,28 @@
 {
  "package": "uz.rijol.planshet",
- "version": "0.10.6-sinov.31",
- "versionCode": 100631,
+ "version": "0.10.6-sinov.32",
+ "versionCode": 100632,
  "kanal": "sinov",
- "apk": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.31-planshet/Muhaddis-AI-v0.10.6-sinov.31.apk",
- "size": 173222828,
- "sha256": "ebdaa2216fed24cd38eeafdd7518c747ff324af44611e93bc6d7e4d783c251c1",
- "date": "2026-11-17",
+ "apk": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.32-planshet/Muhaddis-AI-v0.10.6-sinov.32.apk",
+ "size": 173226924,
+ "sha256": "b7f419f23ee2d7246eaec0e80e32e2a81b87abfc195f6d1d08745b5715851ebd",
+ "date": "2026-12-23",
  "notes": [
-  "Termiziy, Ibn Moja, Abu Dovud va Nasoiyda 883 ta hadisga Shajara qo‘shildi (avval eski daraxt chiqardi); bog‘lanish «ehtimoliy» (ba’zilari jamlanma tasdig‘i bilan), hech qayerda «aniq» emas.",
-  "Kitob ichidagi takror va «Qarang» ro‘yxatlariga ustoz ro‘yxatidagi AI qarorlari qo‘shildi — har birida «AI qarori · ustoz tasdiqlamagan» belgisi; bosilsa sabab va dalil ochiladi.",
-  "Tuhfa yo‘llarida 545 ta roviy endi kitobning o‘z zanjiridan tanilgan (manba yozuvi bilan).",
-  "Muslim raqamlari tuzatildi: 722 → 822 (3 qism), 1125 → 1126 (2 qism); «Muslim 1126» endi 6 qismli.",
-  "Ba’zi roviy tuzatishlari: «الحسن البصري» to‘g‘ri tanildi; أبو الدرداء yo‘l tepasida endi ko‘rinadi; Shajarada bir ildizga yig‘ilib qolgan turli sahobiylar ajratildi.",
-  "Bir nechta noto‘g‘ri Tuhfa bog‘lanishi «ehtimoliy»ga tushirildi, izohi bilan. Yangilanish ichidan: faqat o‘zgargan 6 baza."
+  "Shajarada bir roviy ketma-ket ikki marta chiqib qolgan joylar tuzatildi — 275 ta kartada (masalan, Nasoiy 478 da «عراك» endi bir marta). Roviy aniq bo‘lmagan ba’zi hadislarda takror hali qolgan.",
+  "Abu Dovud va Ibn Mojaning 112 ta hadisida «AI qarori» izohidagi oxiri uzilib qolgan sahobiy ismlari to‘g‘rilandi (masalan, «أبي بن» o‘rniga «أبي بن كعب»).",
+  "Yangilanishda faqat o‘zgargan 1 ta baza yuklanadi, Daftarim saqlanadi."
  ],
  "native": 1,
  "veb": {
-  "versiya": "0.10.6-sinov.31",
-  "versionCode": 100631,
-  "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.31-planshet/veb-0.10.6-sinov.31.zip",
-  "sha256": "75cfffd9537a4a1ee731a8060dca96e07568c04b8d4b18f663243f4e8f86bd2b",
-  "hajm": 4193218,
+  "versiya": "0.10.6-sinov.32",
+  "versionCode": 100632,
+  "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.32-planshet/veb-0.10.6-sinov.32.zip",
+  "sha256": "83c0c8d94ab68797c59995c7dcbbff66ff9d8891d1021042339b97df5f37d841",
+  "hajm": 4193750,
   "min_native": 1
  },
  "bazalar": {
-  "belgi": "8700fa208e9f1a04",
+  "belgi": "535d62b71d43c46d",
   "fayllar": {
    "rijol.sqlite": {
     "sha256": "c97e92a67c27ba6df01eaab3c170eb7d9201990fcdd7f6b17495bad87c702326",
@@ -60,11 +57,11 @@
     "hajm": 46759936
    },
    "kitob_karta.sqlite": {
-    "sha256": "0b3d827661ad50cc868d0798ecdca138c9801474c013404203f8e73100fa4af1",
+    "sha256": "a7bd993bfbdcb81f844086af9526904738b63e61b9cc5e2ed4630a42ec9d7b1f",
     "hajm": 121012224,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.31-planshet/kitob_karta.sqlite.xz",
-    "xz_sha256": "758351ad6066e060cf69e34a01762ec6bb886ab5cc362999ba7985a0839acde1",
-    "xz_hajm": 8981356
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.32-planshet/kitob_karta.sqlite.xz",
+    "xz_sha256": "97670e5f1e0a7383d42bf46ce636ec6d0f0602541b43b027d640eab85207ae62",
+    "xz_hajm": 8982408
    },
    "kitob_mashq.sqlite": {
     "sha256": "ded8f94869163054e5672d796b8101ca38fbfaf24715617d5dd6063621f1bdbf",
@@ -78,11 +75,11 @@
     "xz_hajm": 7230632
    },
    "kitob_mustalah.sqlite": {
-    "sha256": "13c72887bb2640d6e62ee1cb0b505108e039a507410ed5394163171d4626416e",
+    "sha256": "5473ec45dc7a3fc08aad2e806484882c36f42dfd1dabcc75bfef60bc15796b46",
     "hajm": 647168,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.9-planshet/kitob_mustalah.sqlite.xz",
-    "xz_sha256": "e10ed404e3d5738da800d5d638aa644c7092b17a46cf0b772e1f2074ad08efdc",
-    "xz_hajm": 57772
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.32-planshet/kitob_mustalah.sqlite.xz",
+    "xz_sha256": "dacbd7f717e4c2bd1e02852650746ad4817a98b767e6505b46cdcb56801d7b61",
+    "xz_hajm": 57780
    },
    "kitob_mutobaa.sqlite": {
     "sha256": "3456b4dda95c633405d51d30a26aedce87485a2fab3f29d03b5723ebfd720a3d",
