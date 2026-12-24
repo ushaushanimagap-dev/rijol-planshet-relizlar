@@ -1,28 +1,29 @@
 {
  "package": "uz.rijol.planshet",
- "version": "0.10.6-sinov.32",
- "versionCode": 100632,
+ "version": "0.10.6-sinov.33",
+ "versionCode": 100633,
  "kanal": "sinov",
- "apk": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.32-planshet/Muhaddis-AI-v0.10.6-sinov.32.apk",
- "size": 173226924,
- "sha256": "b7f419f23ee2d7246eaec0e80e32e2a81b87abfc195f6d1d08745b5715851ebd",
- "date": "2026-12-23",
+ "apk": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/Muhaddis-AI-v0.10.6-sinov.33.apk",
+ "size": 173665196,
+ "sha256": "72d9b0a1135072ad7d682275371131273f96ba795b93971370b7d02919699e44",
+ "date": "2026-12-24",
  "notes": [
-  "Shajarada bir roviy ketma-ket ikki marta chiqib qolgan joylar tuzatildi — 275 ta kartada (masalan, Nasoiy 478 da «عراك» endi bir marta). Roviy aniq bo‘lmagan ba’zi hadislarda takror hali qolgan.",
-  "Abu Dovud va Ibn Mojaning 112 ta hadisida «AI qarori» izohidagi oxiri uzilib qolgan sahobiy ismlari to‘g‘rilandi (masalan, «أبي بن» o‘rniga «أبي بن كعب»).",
-  "Yangilanishda faqat o‘zgargan 1 ta baza yuklanadi, Daftarim saqlanadi."
+  "Sunan kitoblariga 580 ta yangi karta qo‘shildi: Nasoiy 339, Abu Dovud 114, Ibn Moja 64, Termiziy 63. Bu hadislarda endi Shajara (yo‘llar daraxti) ochiladi. Ularning Tuhfa bilan bog‘lanishi hali «aniq» emas — kartaning o‘zida shunday yozib qo‘yilgan.",
+  "«Tuhfat al-Ashraf»dan olingan ma’lumot kitob matni bilan solishtirildi: 191 ta kartada noto‘g‘ri yozilgan roviy ismi yoki sarlavha to‘g‘rilandi. Shulardan 34 tasida yo‘l ichida boshqa roviy turgan edi (masalan, Buxoriy 4593). Yana 4 ta hadis Tuhfaning to‘g‘ri yozuviga bog‘landi (masalan, Nasoiy 1887).",
+  "«AI qarori» izohi endi chapdan o‘ngga o‘qiladi: o‘zbekcha gap ichidagi arabcha ismlar joyini almashtirmaydi.",
+  "Yangilanishda faqat o‘zgargan bazalar yuklanadi, Daftarim saqlanadi."
  ],
  "native": 1,
  "veb": {
-  "versiya": "0.10.6-sinov.32",
-  "versionCode": 100632,
-  "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.32-planshet/veb-0.10.6-sinov.32.zip",
-  "sha256": "83c0c8d94ab68797c59995c7dcbbff66ff9d8891d1021042339b97df5f37d841",
-  "hajm": 4193750,
+  "versiya": "0.10.6-sinov.33",
+  "versionCode": 100633,
+  "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/veb-0.10.6-sinov.33.zip",
+  "sha256": "6d32661427621ffeb5bbc671cf7473a32eb44a8351a222fc9d7d2b224a370bec",
+  "hajm": 4193887,
   "min_native": 1
  },
  "bazalar": {
-  "belgi": "535d62b71d43c46d",
+  "belgi": "a928060c40f84f01",
   "fayllar": {
    "rijol.sqlite": {
     "sha256": "c97e92a67c27ba6df01eaab3c170eb7d9201990fcdd7f6b17495bad87c702326",
@@ -57,11 +58,11 @@
     "hajm": 46759936
    },
    "kitob_karta.sqlite": {
-    "sha256": "a7bd993bfbdcb81f844086af9526904738b63e61b9cc5e2ed4630a42ec9d7b1f",
-    "hajm": 121012224,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.32-planshet/kitob_karta.sqlite.xz",
-    "xz_sha256": "97670e5f1e0a7383d42bf46ce636ec6d0f0602541b43b027d640eab85207ae62",
-    "xz_hajm": 8982408
+    "sha256": "2942debaecde83cf2de9c3af52c306b44bbe2c9a26930c98a1afe9409aa39067",
+    "hajm": 122941440,
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/kitob_karta.sqlite.xz",
+    "xz_sha256": "2e50ad1fb8899150221a3f5dfcfa9df758c6891e02c04217867801ed37134f3d",
+    "xz_hajm": 9152780
    },
    "kitob_mashq.sqlite": {
     "sha256": "ded8f94869163054e5672d796b8101ca38fbfaf24715617d5dd6063621f1bdbf",
@@ -82,11 +83,11 @@
     "xz_hajm": 57780
    },
    "kitob_mutobaa.sqlite": {
-    "sha256": "3456b4dda95c633405d51d30a26aedce87485a2fab3f29d03b5723ebfd720a3d",
-    "hajm": 22806528,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.29-planshet/kitob_mutobaa.sqlite.xz",
-    "xz_sha256": "98aa07d1b57ac6c868293580ac5918a03a83e3cf66df92124848bd7928c2185b",
-    "xz_hajm": 2320140
+    "sha256": "72fc73e45d87db45560f5388173f9d22d1af7b99267bd1031ca56b58ecec9cf0",
+    "hajm": 22994944,
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/kitob_mutobaa.sqlite.xz",
+    "xz_sha256": "5f1fedd9ebadc43a68af698874125267be79c8eba38d92111fea46d46207571d",
+    "xz_hajm": 2350312
    },
    "kitob_muvatta.sqlite": {
     "sha256": "899f1097ce67786d1251b4cd9bbdbe67e07744ff81007868b33bd32656a6b756",
@@ -110,11 +111,11 @@
     "xz_hajm": 4304056
    },
    "kitob_tuhfa.sqlite": {
-    "sha256": "836a4647967d4557e6a79ac6713e3a1f31e5074a255471a6a45edf53545a93b7",
-    "hajm": 367247360,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.31-planshet/kitob_tuhfa.sqlite.xz",
-    "xz_sha256": "52ea73450f24df4045d5ad8638f9f228279e38cec95da51c6007365aad2d9538",
-    "xz_hajm": 26098400
+    "sha256": "ced80cb60129d58b3b2dbc947b8158c90b6a012eb2a4a63a69bed1e2270c8473",
+    "hajm": 368300032,
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/kitob_tuhfa.sqlite.xz",
+    "xz_sha256": "aaa9afc639d8f69869c674c2a1a05d958413afc8a1f03f7b1b4e984652434394",
+    "xz_hajm": 26163652
    }
   }
  }
