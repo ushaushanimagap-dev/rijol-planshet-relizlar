@@ -1,29 +1,31 @@
 {
  "package": "uz.rijol.planshet",
- "version": "0.10.6-sinov.33",
- "versionCode": 100633,
+ "version": "0.10.6-sinov.34",
+ "versionCode": 100634,
  "kanal": "sinov",
- "apk": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/Muhaddis-AI-v0.10.6-sinov.33.apk",
- "size": 173665196,
- "sha256": "72d9b0a1135072ad7d682275371131273f96ba795b93971370b7d02919699e44",
- "date": "2026-12-24",
+ "apk": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.34-planshet/Muhaddis-AI-v0.10.6-sinov.34.apk",
+ "size": 173677484,
+ "sha256": "e122bc5394e17444fd170506c2989987de678fd098652f97c6a44e38e47b8b72",
+ "date": "2026-12-25",
  "notes": [
-  "Sunan kitoblariga 580 ta yangi karta qo‘shildi: Nasoiy 339, Abu Dovud 114, Ibn Moja 64, Termiziy 63. Bu hadislarda endi Shajara (yo‘llar daraxti) ochiladi. Ularning Tuhfa bilan bog‘lanishi hali «aniq» emas — kartaning o‘zida shunday yozib qo‘yilgan.",
-  "«Tuhfat al-Ashraf»dan olingan ma’lumot kitob matni bilan solishtirildi: 191 ta kartada noto‘g‘ri yozilgan roviy ismi yoki sarlavha to‘g‘rilandi. Shulardan 34 tasida yo‘l ichida boshqa roviy turgan edi (masalan, Buxoriy 4593). Yana 4 ta hadis Tuhfaning to‘g‘ri yozuviga bog‘landi (masalan, Nasoiy 1887).",
-  "«AI qarori» izohi endi chapdan o‘ngga o‘qiladi: o‘zbekcha gap ichidagi arabcha ismlar joyini almashtirmaydi.",
+  "80 ta Sunan kartasidan boshqa hadisga tegishli yo‘llar olib tashlandi (masalan, Abu Dovud 4404). Sabab: «Tuhfat al-Ashraf»da bitta raqam ba’zan ikki hadisga qo‘yilgan.",
+  "Shajara: 374 ta kartada roviy bitta yo‘lda ikki marta chizilgan yoki yo‘l boshqa sahobiyning tarmog‘iga osilgan edi. Endi ular to‘g‘ri chiziladi (masalan, Buxoriy 1930, Buxoriy 3985). Hali hammasi emas: 273 ta kartada ism takrori qolgan (masalan, Buxoriy 2053), ular keyingi versiyaga qoldi.",
+  "3 ta kartada sahobiy ismi almashdi: Abu Dovud 2241 م, 2242 va Ibn Moja 1952 da endi «قيس بن الحارث» turadi. Ilgari begona yo‘l sabab «قيس بن سعد بن عبادة» yozilgan edi.",
+  "5 ta yangi karta qo‘shildi: Nasoiy 1171, 1339, 1340, 4981 va Termiziy 3581.",
+  "13 ta kartada ilgari «aniqlanmagan» turgan sahobiy endi ko‘rsatiladi.",
   "Yangilanishda faqat o‘zgargan bazalar yuklanadi, Daftarim saqlanadi."
  ],
  "native": 1,
  "veb": {
-  "versiya": "0.10.6-sinov.33",
-  "versionCode": 100633,
-  "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/veb-0.10.6-sinov.33.zip",
-  "sha256": "6d32661427621ffeb5bbc671cf7473a32eb44a8351a222fc9d7d2b224a370bec",
-  "hajm": 4193887,
+  "versiya": "0.10.6-sinov.34",
+  "versionCode": 100634,
+  "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.34-planshet/veb-0.10.6-sinov.34.zip",
+  "sha256": "30b3c45d80dd8f323c5e4f9752b8887294887ae5ebf91e0d1e17918288d1be90",
+  "hajm": 4197256,
   "min_native": 1
  },
  "bazalar": {
-  "belgi": "a928060c40f84f01",
+  "belgi": "4e6997376132990a",
   "fayllar": {
    "rijol.sqlite": {
     "sha256": "c97e92a67c27ba6df01eaab3c170eb7d9201990fcdd7f6b17495bad87c702326",
@@ -58,11 +60,11 @@
     "hajm": 46759936
    },
    "kitob_karta.sqlite": {
-    "sha256": "2942debaecde83cf2de9c3af52c306b44bbe2c9a26930c98a1afe9409aa39067",
-    "hajm": 122941440,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/kitob_karta.sqlite.xz",
-    "xz_sha256": "2e50ad1fb8899150221a3f5dfcfa9df758c6891e02c04217867801ed37134f3d",
-    "xz_hajm": 9152780
+    "sha256": "de62a93fd8d0916939938024be9f3fc6bf937b5711f2f4433287520caca5b5ac",
+    "hajm": 123002880,
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.34-planshet/kitob_karta.sqlite.xz",
+    "xz_sha256": "f0431f8f50daf0e6b12e0c0b44dea90dcf43d176f5e3878f859578ed162108c9",
+    "xz_hajm": 9162400
    },
    "kitob_mashq.sqlite": {
     "sha256": "ded8f94869163054e5672d796b8101ca38fbfaf24715617d5dd6063621f1bdbf",
@@ -83,11 +85,11 @@
     "xz_hajm": 57780
    },
    "kitob_mutobaa.sqlite": {
-    "sha256": "72fc73e45d87db45560f5388173f9d22d1af7b99267bd1031ca56b58ecec9cf0",
+    "sha256": "ec0b77a86a2cb9a81cccf3ed5fe4834d2299d0d4274578ef16cdc776daf54919",
     "hajm": 22994944,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/kitob_mutobaa.sqlite.xz",
-    "xz_sha256": "5f1fedd9ebadc43a68af698874125267be79c8eba38d92111fea46d46207571d",
-    "xz_hajm": 2350312
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.34-planshet/kitob_mutobaa.sqlite.xz",
+    "xz_sha256": "7043ea89d9533bbd59430cc636a5e1ff22aff800d1329fbfb2e128b195388ffc",
+    "xz_hajm": 2347828
    },
    "kitob_muvatta.sqlite": {
     "sha256": "899f1097ce67786d1251b4cd9bbdbe67e07744ff81007868b33bd32656a6b756",
@@ -111,11 +113,11 @@
     "xz_hajm": 4304056
    },
    "kitob_tuhfa.sqlite": {
-    "sha256": "ced80cb60129d58b3b2dbc947b8158c90b6a012eb2a4a63a69bed1e2270c8473",
-    "hajm": 368300032,
-    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.33-planshet/kitob_tuhfa.sqlite.xz",
-    "xz_sha256": "aaa9afc639d8f69869c674c2a1a05d958413afc8a1f03f7b1b4e984652434394",
-    "xz_hajm": 26163652
+    "sha256": "f2dfa32c234deb3715a44f1aec044cd35823ef47ccba5f89b05b4caae64089ed",
+    "hajm": 368312320,
+    "url": "https://github.com/ushaushanimagap-dev/rijol-planshet-relizlar/releases/download/v0.10.6-sinov.34-planshet/kitob_tuhfa.sqlite.xz",
+    "xz_sha256": "4b893763921dad6c13a6227898d0a9806b1e517f623804f53ade692948ca226d",
+    "xz_hajm": 26163000
    }
   }
  }
